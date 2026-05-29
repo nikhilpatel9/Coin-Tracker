@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style src="style.css"></style>
+</head>
+<body>
+    <input id="search" type="text" placeholder="Search by Name or Symbol" onclick="searchCoin()">
+    <button onclick="sortByMarketCap()">Sort By Mkt Cap</button>
+    <button onclick="sortBy24hChange()">Sort By percentage </button>
+    <table border="1px" >
+        <tr >
+            <td id="image"></td>
+            <td id="name"></td>
+            <td id="symbol"></td>
+            <td id="current_price"></td>
+            <td id="total_volume"></td>
+            <td id="market_cap_change_percentage_24h"></td>
+            <td id="market_cap"></td>
+        </tr>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+#image img {
+    display: block;
+    margin-bottom: 16px; /* Adjust this to match the spacing/height of your <p> tags */
+}
